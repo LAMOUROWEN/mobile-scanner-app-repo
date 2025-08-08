@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+node_modules/
+.expo/
+android/
+ios/
+*.log
+.DS_Store
+.env
